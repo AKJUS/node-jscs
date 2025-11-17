@@ -68,14 +68,14 @@
     "exit": "~0.1.2",
     "glob": "^5.0.1",
     "htmlparser2": "3.8.3",
-    "js-yaml": "~3.4.0",
+    "js-yaml": "~4.1.1",
     "jscs-jsdoc": "^2.0.0",
     "jscs-preset-wikimedia": "~1.0.0",
     "jsonlint": "~1.6.2",
-    "lodash": "~3.10.0",
+    "lodash": "~4.17.21",
     "minimatch": "~3.0.0",
     "natural-compare": "~1.2.2",
-    "pathval": "~0.1.1",
+    "pathval": "~2.0.1",
     "prompt": "~0.2.14",
     "reserved-words": "^0.1.1",
     "resolve": "^1.1.6",
@@ -99,7 +99,7 @@
     "sinon-chai": "^2.8.0",
     "unicode-7.0.0": "~0.1.5",
     "unit-coverage": "^4.0.1",
-    "xml2js": "~0.4.4"
+    "xml2js": "~0.6.2"
   },
   "bin": {
     "jscs": "./bin/jscs"
